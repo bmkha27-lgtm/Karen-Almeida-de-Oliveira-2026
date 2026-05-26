@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Karen Almeida</title>
+        <link rel="stylesheet" href="netflix.css">
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    </head>
+    <body>
+        <header class="cabecalho">
+            <div class="logo">
+                <img src="logo.png" alt="" width="80px">
+            </div>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="https://www.netflix.com/browse/genre/83">Séries</a>
+            <a href="https://www.netflix.com/browse/genre/34399">Filmes</a>
+            <a href="https://www.netflix.com/games">Jogos</a>
+            <a href="https://open.spotify.com/intl-pt/artist/3qvcCP2J0fWi0m0uQDUf6r">Músicas</a>
+            <a href="https://www.netflix.com/browse/my-list">Minha Lista</a>
+            
+        </nav>
+         </header>
+         <section class="banner">
+            <div class="conteudo">
+                <p class="titulo">Karen Almeida</p>
+                <p class="detalhes">
+                    <span> 27 DE JUNHO DE 2004 - 22 TEMPORADAS </span>
+                    <span class="stars">
+                        <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                        <i class="fa-solid fa-star" style="color: rgb(255, 0, 0);"></i>
+                    </span>
+                    <p class="descricao">
+                        Karen Almeida, de apenas 21 anos, vive na Zona Leste de São Paulo. Pertos dos seus 22 anos, ela enfrenta as complicações e responsabilidades da vida adulta. Com a rotina do dia a dia, acaba se esquecendo o quanto é determinada, esforçada, maravilhosa, bonita, inteligente, divertida e trabalhadora. Mas, com a ajuda dos seus guias, logo tende a enfrentar cada um dos obstáculos que aparecerem. Quem a vê por fora não imagina o quão bonita ela é por dentro também. O poder que ela carrega se concentra todo no olhar. A gente nunca perde por oferecer amor, e tudo que resume a Karen Almeida eu irei fazer ou falar com amor, não se esqueça do mulherão que você é - e isso não se resume a corpo. Aos meus olhos ela é uma obra de arte, que nem Van Gogh se tivessse vivo conseguiria superar.
+                </p>
+        <div class="botoes">
+        <button><i class="fa-solid fa-play"></i></i> Continuar</button>
+        <button><i class="fa-solid fa-star"></i> Favoritar</button>
+        </div>     
+    </section>
+    <section class="momentos">
+        <h2> Melhores Momentos</h2>
+        <!-- Slider main container -->
+<!-- Slider main container -->
+<div class="swiper">
+  <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+             <!-- Slides -->
+
+            <div class="swiper-slide"> <img src="./almeida/12.png"></div>
+            <div class="swiper-slide"><img src="./almeida/10.png"></div>
+            <div class="swiper-slide"><img src="./almeida/5.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/8.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/9.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/6.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/5.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/12.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/10.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/2.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/20.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/30.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/50.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/60.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/70.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/100.png"></div>
+            <div class="swiper-slide"> <img src="./almeida/15.png"></div>
+        </div>
+</div>
+<footer>
+    2026 - Bruna - Todos os direito reservados
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="netflix.js"></script>
+
+<script>
+    const swiper = new Swiper('.swiper', {
+        loop: true,
+        autoplay: {
+            delay: 2700,
+            disableOnInteraction: false,
+        },
+        slidesPerView: 2,
+        spaceBetween: 10,
+        loop:true,
+        breakpoints: {
+            600: {
+                loop: true,
+                slidesPerView: 3,
+                spaceBetween: 15,
+            },
+            900: {
+                loop: true,
+                slidesPerView: 4,
+                spaceBetween: 30,
+            },
+        }
+    });
+</script>
+    </body>
+    </html>
